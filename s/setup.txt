@@ -203,7 +203,11 @@ B. 再用手機打開
 常見問題
 ────────────────────────────────
 Q：問小祕書說「連不上 Claude／登入過期」？
-A：開 PowerShell 輸入  claude auth login  ，用 Claude Pro 帳號重新登入。
+A：按看板左下角 ⚙，在「AI 帳號」按「登入」，會開一個小視窗和瀏覽器，照著登入就好，不用打指令。
+
+Q：選了學校的 Google 帳號，Gemini 卻不能用？
+A：學校的管理員沒有開放。按 ⚙ →「AI 帳號」→ Gemini 的「換帳號」，
+   瀏覽器打開後選「使用其他帳戶」，改用個人的 Gmail。（學校信箱、手機看板照樣用學校帳號，不受影響。）
 
 Q：早上打開電腦，日期是今天，課表卻停在昨天？
 A：這是 12 月 23 日以前的舊版才有的問題（電腦睡眠一晚後，背景程式自己關掉了）。
@@ -228,9 +232,7 @@ A：可以。按 ⚙ →「用哪一個 AI」，有三種選擇：
    ・Gemini 接管：全部交給 Gemini
    ・自動：平常用 Claude，不能用時自動換 Gemini
    選好可以按「試一下」，再按「儲存」。也可以直接跟小祕書說「換成 Gemini」「換回 Claude」。
-   第一次用 Gemini 前，要先裝 Google 的 Antigravity CLI（程式名稱是 agy）：
-     1. 開 PowerShell 輸入  irm https://antigravity.google/cli/install.ps1 | iex
-     2. 裝好後重開一個 PowerShell，輸入  agy login  ，用你的 Google 帳號登入
+   第一次用 Gemini 前，在同一頁的「AI 帳號」按 Gemini 的「安裝並登入」，用個人的 Google 帳號登入。
    ・用的是你 Google 帳號的 Gemini 額度，小祕書不會動用另外購買的 AI 點數。
    ・注意：換成 Gemini 後，學校信件、課堂筆記和照片會交給 Google 的 Gemini 處理，裡面可能有學生姓名，
      請自己決定要不要用。
